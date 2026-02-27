@@ -1,0 +1,27 @@
+# Render deployment configuration for the Legal RAG Chatbot Flask API
+
+services:
+  - type: web
+    name: legal-rag-api
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.0
+      - key: FLASK_PORT
+        value: 5000
+      - key: FLASK_DEBUG
+        value: false
+      - key: GROQ_API_KEY
+        fromService:
+          type: env
+          name: GROQ_API_KEY
+      - key: DATA_DIRECTORY
+        value: data
+      - key: RELOAD_DOCUMENTS
+        value: false
+    routes:
+      - path: /
+        destination: /health

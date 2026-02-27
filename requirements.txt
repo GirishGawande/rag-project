@@ -1,0 +1,25 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+langchain_groq
+python-dotenv
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+Werkzeug==2.3.7
+
+# Streamlit
+# numpy will be installed automatically as a dependency. On Windows you
+# may prefer installing a binary via conda first to avoid build errors:
+#   conda install numpy
+streamlit==1.31.0
+
+# Additional utilities
+requests==2.31.0
+python-multipart==0.0.6

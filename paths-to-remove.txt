@@ -1,0 +1,3 @@
+.venv
+notebook/.env
+notebook/pdf_loader.ipynb
